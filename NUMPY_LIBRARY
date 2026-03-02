@@ -1,0 +1,621 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "0e5b5bf4-15be-4bf2-9b1e-ea33fa5e3b3e",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[1 2 3 4 5]\n"
+     ]
+    }
+   ],
+   "source": [
+    "import numpy as np\n",
+    "arr = np.array([1, 2, 3, 4, 5])\n",
+    "print(arr)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 2,
+   "id": "5f737277-fb9b-429a-be12-0d55c66322ea",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[1 2 3]\n",
+      " [4 5 6]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "arr2 = np.array([[1,2,3],[4,5,6]])\n",
+    "print(arr2)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 3,
+   "id": "9669dc4e-f25a-4403-9354-c022150dcec5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "(2, 3)\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(arr2.shape)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 4,
+   "id": "457ff02e-59bc-4cab-b4b3-44d0c6065389",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "int64\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(arr2.dtype)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "id": "b43d7a6d-2c74-4f33-b8ec-5381f2489552",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[0. 0. 0.]\n",
+      " [0. 0. 0.]\n",
+      " [0. 0. 0.]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "zeros = np.zeros((3,3))\n",
+    "print(zeros)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 6,
+   "id": "7f4b67eb-4a43-4f66-b59d-e0e53709663d",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[1. 1. 1. 1.]\n",
+      " [1. 1. 1. 1.]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "ones = np.ones((2,4))\n",
+    "print(ones)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 7,
+   "id": "f28af939-ca8d-4687-a6fd-b06ad050b778",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[1 3 5 7 9]\n"
+     ]
+    }
+   ],
+   "source": [
+    "range_arr = np.arange(1,10,2)\n",
+    "print(range_arr)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 8,
+   "id": "0f75db8a-67a2-4869-b80a-eb04056381f9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[0.   0.25 0.5  0.75 1.  ]\n"
+     ]
+    }
+   ],
+   "source": [
+    "lin = np.linspace(0,1,5)\n",
+    "print(lin)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 9,
+   "id": "1814b5be-6ea4-4de5-b086-2ef9d5ff5dc7",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[0 1 2]\n",
+      " [3 4 5]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "arr = np.arange(6).reshape(2,3)\n",
+    "print(arr)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 10,
+   "id": "defdc26d-ae17-44d7-bdcf-76d6d2ae7301",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[0 1 2 3 4 5]\n"
+     ]
+    }
+   ],
+   "source": [
+    "flat = arr.flatten()\n",
+    "print(flat)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 11,
+   "id": "f95691f4-5f80-4cc4-8fc0-9a63fca8b7a8",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "5\n",
+      "0\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(arr.max())\n",
+    "print(arr.min())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 12,
+   "id": "c457317f-16a5-48ab-b1e6-141007cb5f34",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "15\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(arr.sum())"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 13,
+   "id": "be6143fc-2a19-4357-a5c6-8233f9ca2288",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "2.5\n",
+      "2.5\n",
+      "1.707825127659933\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(np.mean(arr))\n",
+    "print(np.median(arr))\n",
+    "print(np.std(arr))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 14,
+   "id": "6ba69710-82ff-422f-82a8-20c34514ec46",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[2 5]\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(arr2[:,1])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 15,
+   "id": "08b02b03-a034-4619-9d69-6bb731f1c0b5",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "6\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(arr2[1,2])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 16,
+   "id": "69e3567d-0148-48cd-ab82-3e83943a2c2f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[5 7 9]\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = np.array([1,2,3])\n",
+    "b = np.array([4,5,6])\n",
+    "print(a + b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 17,
+   "id": "d127400a-ebe0-4fbf-8095-9143a617bacc",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[ 4 10 18]\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(a * b)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 18,
+   "id": "6c9810b4-0d5e-4d9b-a145-548c7ae39345",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[19 22]\n",
+      " [43 50]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "mat1 = np.array([[1,2],[3,4]])\n",
+    "mat2 = np.array([[5,6],[7,8]])\n",
+    "print(np.dot(mat1, mat2))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 19,
+   "id": "a28f3cac-16ed-4345-8403-9aaa39ebc33f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[1 3]\n",
+      " [2 4]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "print(mat1.T)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 20,
+   "id": "676c03af-6476-45fb-b6a1-2831b0a15589",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[1 2 3]\n"
+     ]
+    }
+   ],
+   "source": [
+    "arr = np.array([1,2,2,3,3,3])\n",
+    "print(np.unique(arr))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 21,
+   "id": "4a01d92b-40c5-464e-bd7d-57a05fe1c4c9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[30 40]\n"
+     ]
+    }
+   ],
+   "source": [
+    "arr = np.array([10,20,30,40])\n",
+    "print(arr[arr>20])"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 22,
+   "id": "15f95f3c-59e0-4760-9ddf-8ccefdc7148f",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[10 20  0  0]\n"
+     ]
+    }
+   ],
+   "source": [
+    "arr[arr>25] = 0\n",
+    "print(arr)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 23,
+   "id": "21396d1a-97b8-437a-ace8-9f2b32261793",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[7 7 9 1 1]\n"
+     ]
+    }
+   ],
+   "source": [
+    "rand_int = np.random.randint(1,10,5)\n",
+    "print(rand_int)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 24,
+   "id": "a3ebbbd9-db9a-49b1-aa27-fc34f04c64ad",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[0.34403296 0.46945399]\n",
+      " [0.45181501 0.61827341]\n",
+      " [0.06954335 0.02770131]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "rand_float = np.random.rand(3,2)\n",
+    "print(rand_float)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 25,
+   "id": "e2c5e239-cee2-4e8d-bd14-3655edcd1f19",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[6 5 3 1 7 4 2 9 0 8]\n"
+     ]
+    }
+   ],
+   "source": [
+    "arr = np.arange(10)\n",
+    "np.random.shuffle(arr)\n",
+    "print(arr)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 26,
+   "id": "188fdb0b-4194-42ae-85a7-c8a80b06e7f6",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[1 2 3 4]\n"
+     ]
+    }
+   ],
+   "source": [
+    "arr = np.array([4,1,3,2])\n",
+    "print(np.sort(arr))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 27,
+   "id": "1f5f1efc-08cc-40aa-995f-a91d2cb98b70",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[1 2]\n",
+      " [3 4]\n",
+      " [5 6]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = np.array([[1,2],[3,4]])\n",
+    "b = np.array([[5,6]])\n",
+    "print(np.vstack((a,b)))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 28,
+   "id": "4641c888-7c39-4f5d-a4d6-5af1b64654b9",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[1 2 5 6]\n",
+      " [3 4 7 8]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "a = np.array([[1,2],[3,4]])\n",
+    "b = np.array([[5,6],[7,8]])\n",
+    "print(np.hstack((a,b)))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 29,
+   "id": "5d5ef69c-c84b-41f3-ae27-37b3b589e554",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[[1.         0.98198051]\n",
+      " [0.98198051 1.        ]]\n"
+     ]
+    }
+   ],
+   "source": [
+    "x = np.array([1,2,3])\n",
+    "y = np.array([1,5,7])\n",
+    "print(np.corrcoef(x,y))"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": 30,
+   "id": "e0730378-93d8-489f-9b20-b20795f7b7ad",
+   "metadata": {},
+   "outputs": [
+    {
+     "name": "stdout",
+     "output_type": "stream",
+     "text": [
+      "[4 1 3 2]\n"
+     ]
+    }
+   ],
+   "source": [
+    "np.save('array.npy', arr)\n",
+    "loaded = np.load('array.npy')\n",
+    "print(loaded)"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "31b7a9db-1555-4f19-a4d9-316bcc74d482",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.13.5"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
